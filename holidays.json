@@ -1,8 +1,8 @@
 {
     "status": "success",
-    "last_updated": "2026-11-27 23:10:46",
+    "last_updated": "2026-11-28 22:00:38",
     "description": "작년, 올해, 내년, 내후년(4개년) 공휴일 통합 데이터",
-    "total_count": 85,
+    "total_count": 80,
     "data": [
         {
             "dateKind": "01",
@@ -142,13 +142,6 @@
             "dateName": "기독탄신일",
             "isHoliday": "Y",
             "locdate": 20251225,
-            "seq": 1
-        },
-        {
-            "dateKind": "01",
-            "dateName": "1월1일",
-            "isHoliday": "Y",
-            "locdate": 20260101,
             "seq": 1
         },
         {
@@ -422,34 +415,6 @@
             "dateName": "추석",
             "isHoliday": "Y",
             "locdate": 20270916,
-            "seq": 1
-        },
-        {
-            "dateKind": "01",
-            "dateName": "개천절",
-            "isHoliday": "Y",
-            "locdate": 20271003,
-            "seq": 1
-        },
-        {
-            "dateKind": "01",
-            "dateName": "대체공휴일(개천절)",
-            "isHoliday": "Y",
-            "locdate": 20271004,
-            "seq": 1
-        },
-        {
-            "dateKind": "01",
-            "dateName": "한글날",
-            "isHoliday": "Y",
-            "locdate": 20271009,
-            "seq": 1
-        },
-        {
-            "dateKind": "01",
-            "dateName": "대체공휴일(한글날)",
-            "isHoliday": "Y",
-            "locdate": 20271011,
             "seq": 1
         },
         {
