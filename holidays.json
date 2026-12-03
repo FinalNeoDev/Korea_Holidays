@@ -1,8 +1,8 @@
 {
     "status": "success",
-    "last_updated": "2026-12-02 12:50:44",
+    "last_updated": "2026-12-03 16:59:37",
     "description": "작년, 올해, 내년, 내후년(4개년) 공휴일 통합 데이터",
-    "total_count": 76,
+    "total_count": 85,
     "data": [
         {
             "dateKind": "01",
@@ -188,6 +188,34 @@
         },
         {
             "dateKind": "01",
+            "dateName": "노동절",
+            "isHoliday": "Y",
+            "locdate": 20260501,
+            "seq": 2
+        },
+        {
+            "dateKind": "01",
+            "dateName": "어린이날",
+            "isHoliday": "Y",
+            "locdate": 20260505,
+            "seq": 2
+        },
+        {
+            "dateKind": "01",
+            "dateName": "부처님오신날",
+            "isHoliday": "Y",
+            "locdate": 20260524,
+            "seq": 1
+        },
+        {
+            "dateKind": "01",
+            "dateName": "대체공휴일(부처님오신날)",
+            "isHoliday": "Y",
+            "locdate": 20260525,
+            "seq": 1
+        },
+        {
+            "dateKind": "01",
             "dateName": "전국동시지방선거",
             "isHoliday": "Y",
             "locdate": 20260603,
@@ -268,6 +296,13 @@
             "dateName": "기독탄신일",
             "isHoliday": "Y",
             "locdate": 20261225,
+            "seq": 1
+        },
+        {
+            "dateKind": "01",
+            "dateName": "1월1일",
+            "isHoliday": "Y",
+            "locdate": 20270101,
             "seq": 1
         },
         {
@@ -366,6 +401,27 @@
             "dateName": "대체공휴일(광복절)",
             "isHoliday": "Y",
             "locdate": 20270816,
+            "seq": 1
+        },
+        {
+            "dateKind": "01",
+            "dateName": "추석",
+            "isHoliday": "Y",
+            "locdate": 20270914,
+            "seq": 1
+        },
+        {
+            "dateKind": "01",
+            "dateName": "추석",
+            "isHoliday": "Y",
+            "locdate": 20270915,
+            "seq": 1
+        },
+        {
+            "dateKind": "01",
+            "dateName": "추석",
+            "isHoliday": "Y",
+            "locdate": 20270916,
             "seq": 1
         },
         {
@@ -471,6 +527,13 @@
             "dateName": "어린이날",
             "isHoliday": "Y",
             "locdate": 20280505,
+            "seq": 1
+        },
+        {
+            "dateKind": "01",
+            "dateName": "현충일",
+            "isHoliday": "Y",
+            "locdate": 20280606,
             "seq": 1
         },
         {
