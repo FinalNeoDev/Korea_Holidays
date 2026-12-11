@@ -1,8 +1,8 @@
 {
     "status": "success",
-    "last_updated": "2026-12-10 05:26:55",
+    "last_updated": "2026-12-11 07:26:07",
     "description": "작년, 올해, 내년, 내후년(4개년) 공휴일 통합 데이터",
-    "total_count": 85,
+    "total_count": 83,
     "data": [
         {
             "dateKind": "01",
@@ -300,13 +300,6 @@
         },
         {
             "dateKind": "01",
-            "dateName": "1월1일",
-            "isHoliday": "Y",
-            "locdate": 20270101,
-            "seq": 1
-        },
-        {
-            "dateKind": "01",
             "dateName": "설날",
             "isHoliday": "Y",
             "locdate": 20270206,
@@ -499,13 +492,6 @@
             "dateName": "삼일절",
             "isHoliday": "Y",
             "locdate": 20280301,
-            "seq": 1
-        },
-        {
-            "dateKind": "01",
-            "dateName": "국회의원선거일",
-            "isHoliday": "Y",
-            "locdate": 20280412,
             "seq": 1
         },
         {
